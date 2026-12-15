@@ -1,0 +1,4 @@
+generate_voices.mjs
+serve.mjs
+*.tmp.*
+.env
